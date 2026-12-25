@@ -1,6 +1,6 @@
 cask "macamp" do
-  version "0.21.2"
-  sha256 "cf1d688762eaec9ae05b7fdf654336f95193e5d3ad28b817d7fb1701fa7fe603"
+  version "0.22"
+  sha256 "ecced86153c881c7f0dcc2449d70fd97321f115660ff5fa77babb635197e3c86"
 
   url "https://github.com/alexrel/macamp/releases/download/v#{version}/MacAmp.dmg"
   name "MacAmp"
